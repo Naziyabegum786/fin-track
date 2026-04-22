@@ -1,0 +1,99 @@
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+.title {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-lg);
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+.month {
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.monthLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+.values {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.valueRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-xs);
+}
+.valueDot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+.valueLabel {
+  color: var(--color-text-muted);
+  flex: 1;
+}
+.valueAmount {
+  font-weight: var(--weight-medium);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-primary);
+}
+.netLabel {
+  color: var(--color-text-muted);
+  flex: 1;
+  padding-left: 14px;
+  font-size: var(--text-xs);
+}
+.netAmount {
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xs);
+}
+.positive {
+  color: var(--color-income);
+}
+.negative {
+  color: var(--color-expense);
+}
+.empty {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  text-align: center;
+  padding: var(--space-3xl) 0;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: var(--space-xl);
+  }
+  .title {
+    font-size: var(--text-lg);
+  }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    padding: var(--space-2xl);
+  }
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+  }
+}

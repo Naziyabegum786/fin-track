@@ -1,0 +1,42 @@
+.chartGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+.chartTrend,
+.chartDonut {
+  min-width: 0;
+}
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .chartGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+  .chartTrend {
+    grid-column: 1 / -1;
+  }
+  .bottomRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .chartGrid {
+    grid-template-columns: 3fr 2fr;
+    gap: var(--space-xl);
+  }
+  .chartTrend {
+    grid-column: auto;
+  }
+  .bottomRow {
+    gap: var(--space-xl);
+  }
+}

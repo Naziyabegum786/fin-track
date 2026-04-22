@@ -1,0 +1,9 @@
+/*
+  BREAKPOINT REFERENCE
+  Phone (default):     0px - 639px        base styles
+  Large Phone:         @media (min-width: 640px)   sm
+  Tablet Portrait:     @media (min-width: 768px)   md
+  Tablet Landscape:    @media (min-width: 1024px)  lg
+  Desktop:             @media (min-width: 1280px)  xl
+  Large Desktop:       @media (min-width: 1536px)  2xl
+*/

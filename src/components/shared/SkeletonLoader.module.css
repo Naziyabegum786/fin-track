@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--color-bg-hover) 25%, var(--color-border) 50%, var(--color-bg-hover) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+.text {
+  height: 16px;
+  width: 100%;
+}
+.card {
+  height: 120px;
+  width: 100%;
+}
+.chart {
+  height: 250px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .chart {
+    height: 300px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .chart {
+    height: 350px;
+  }
+}

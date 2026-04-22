@@ -1,0 +1,81 @@
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+.title {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-lg);
+}
+.grid {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-end;
+  height: 180px;
+}
+.cell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  height: 100%;
+  justify-content: flex-end;
+}
+.dayLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-weight: var(--weight-medium);
+  order: -1;
+}
+.bar {
+  width: 100%;
+  max-width: 40px;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  transition: height var(--transition-slow);
+  min-height: 4px;
+}
+.amount {
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.count {
+  font-size: 9px;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: var(--space-xl);
+  }
+  .title {
+    font-size: var(--text-lg);
+  }
+  .grid {
+    height: 220px;
+    gap: var(--space-md);
+  }
+  .amount {
+    font-size: var(--text-xs);
+  }
+  .count {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    padding: var(--space-2xl);
+  }
+  .grid {
+    height: 260px;
+  }
+  .bar {
+    max-width: 60px;
+  }
+}

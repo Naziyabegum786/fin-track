@@ -1,0 +1,60 @@
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.tableWrap {
+  display: none;
+}
+.table {
+  width: 100%;
+}
+.th {
+  padding: var(--space-md);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: left;
+  border-bottom: 2px solid var(--color-border);
+  white-space: nowrap;
+}
+.thRight {
+  text-align: right;
+}
+.thNote {
+  max-width: 150px;
+}
+.resetBtn {
+  margin-top: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-accent-text);
+  background: var(--color-accent);
+}
+
+@media (min-width: 768px) {
+  .cardList {
+    display: none;
+  }
+  .tableWrap {
+    display: block;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+  .th {
+    padding: var(--space-md) var(--space-lg);
+  }
+}
+
+@media (min-width: 1024px) {
+  .thNote {
+    max-width: 200px;
+  }
+}

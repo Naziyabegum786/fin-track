@@ -1,0 +1,49 @@
+.message {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-xl);
+}
+.actions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: flex-end;
+}
+.cancelBtn {
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+.cancelBtn:hover {
+  background: var(--color-bg-hover);
+}
+.confirmBtn {
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-inverse);
+  transition: all var(--transition-fast);
+}
+.danger {
+  background: var(--color-expense);
+}
+.danger:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 768px) {
+  .actions {
+    gap: var(--space-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  .confirmBtn, .cancelBtn {
+    padding: var(--space-sm) var(--space-xl);
+  }
+}
